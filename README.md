@@ -11,7 +11,7 @@ BNO085'i UART-RVC moduna almak için PS0 ve PS1 pinlerini ayarlamak gerekiyor:
 
 | BNO085 Pin | Bağlantı |
 |------------|----------|
-| PS0 | 3.3V |
+| PS0 | 3.3V |  
 | PS1 | GND |
 | SDA (TX) | USB-UART adaptör RX |
 | 3V3 | USB-UART adaptör 3.3V |
@@ -82,6 +82,8 @@ ros2 topic echo /imu/data
 ## UART-RVC değil de tam UART protokolü istiyorsanız
 
 Bu driver UART-RVC modunu kullanıyor. UART-RVC basit ve tek yönlü, sensör sadece yaw/pitch/roll + linear ivme gönderiyor. Gyro (angular velocity) verisi yok.
+
+NOT: biz bunu kullanıyoruz çok detaylı,kapsamlı veriye ihtiyacımız olmadığı için bunun bağlantısı çok kısa ve basit gördüğünüz gibi zaten ama bundan dolayı pek veri vermiyo dümdüz euler açılarını veriyor eğer isterseniz düz UART,SPI öneririm onlarda tüm verilere erişebiliyorsunuz detaylarını ai den öğrenirsiniz. UART-RVC robot vacuum cleaner için yapılmış otonom araçlarda vs. kullanılıyo işte öyle yani
 
 Eğer angular velocity lazımsa ya da sensörü yazılımdan yapılandırmak istiyorsanız tam UART protokolüne (SHTP) geçmeniz gerekiyor. Bunun için:
 
