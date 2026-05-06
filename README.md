@@ -2,7 +2,7 @@
 
 Adafruit BNO085 breakout'u UART-RVC modunda okuyup ROS 2 topic'e basan minimal bir driver.
 Jetson Orin veya herhangi bir Linux makine üzerinde çalışır.
-
+direkt github linkini ai'a atın bilmeniz gereken her şeyi öğretir kodlar vs. de var
 ---
 
 ## Donanım Bağlantısı
