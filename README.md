@@ -94,6 +94,8 @@ Eğer angular velocity lazımsa ya da sensörü yazılımdan yapılandırmak ist
 
 O yönde gidecekseniz Adafruit'in Arduino kütüphanesine ve resmi BNO08x datasheet'ine bakın, ya da I2C/SPI kullanmayı düşünün — Linux'ta bunlar için hazır kütüphaneler daha olgun.
 
+ek olarak bno080 mor olan kartı da denedim birebir aynı bağlantılarla aynı kodlarla tamamen uyumlu çalışıyor.
+
 ---
 
 ## Parametreler
